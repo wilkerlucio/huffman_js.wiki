@@ -1,0 +1,1 @@
+sempre que vou usar decodeTree da Huffman.decodeTree is not a function, poderia me ajudar?
